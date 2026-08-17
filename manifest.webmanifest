@@ -1,0 +1,12 @@
+{
+  "name": "WatchVault Pro",
+  "short_name": "WatchVault",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080a0f",
+  "theme_color": "#0a0c12",
+  "description": "Personal anime, series and movie tracker",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
